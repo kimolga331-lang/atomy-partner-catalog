@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174a3a">
+  <title>Atomy | Ким Ольга Валерьевна</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="На главный экран">
+      <span class="brand-mark">A</span>
+      <span>личный каталог</span>
+    </a>
+    <button class="icon-button" id="cartTop" aria-label="Открыть корзину">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+      <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="profile">
+        <img src="assets/partner.jpg" alt="Ким Ольга Валерьевна">
+        <div>
+          <span class="eyebrow">Ваш партнёр Atomy</span>
+          <h1>Ким Ольга Валерьевна</h1>
+          <a class="phone" href="tel:+77011456111">+7 701 145 6111</a>
+        </div>
+      </div>
+      <p>Подберу товары под ваши задачи, оформлю заказ и отвечу на любые вопросы.</p>
+      <a class="whatsapp-link" href="https://wa.me/77011456111" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    </section>
+
+    <nav class="quick-nav" aria-label="Разделы каталога">
+      <button class="active" data-scroll="products">Товары</button>
+      <button data-scroll="sets">Наборы</button>
+      <button data-scroll="benefit">Копилка выгоды</button>
+      <button data-scroll="about">О себе</button>
+    </nav>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Каталог</span>
+          <h2>Популярные товары</h2>
+        </div>
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Поиск" autocomplete="off">
+        </label>
+      </div>
+      <div class="categories" id="categories"></div>
+      <div class="products" id="productGrid"></div>
+    </section>
+
+    <section class="section" id="sets">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Готовые решения</span>
+          <h2>Наборы</h2>
+        </div>
+      </div>
+      <div class="sets-grid" id="setsGrid"></div>
+    </section>
+
+    <section class="benefit" id="benefit">
+      <div>
+        <span class="eyebrow">Игра на 2 минуты</span>
+        <h2>Копилка выгоды</h2>
+        <p>Выберите ежемесячные покупки и узнайте примерную экономию за год с регистрацией.</p>
+      </div>
+      <button class="primary-button" id="openCalculator">Посчитать выгоду</button>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Обо мне</span>
+          <h2>Отвечу на ваши вопросы</h2>
+        </div>
+      </div>
+      <div class="faq" id="faq">
+        <details><summary>Можно просто покупать для себя?</summary><p>Да. Регистрация бесплатная, и вы покупаете по цене участника. Приглашать людей не обязательно.</p></details>
+        <details><summary>Нужно покупать каждый месяц?</summary><p>Нет. Обязательных планов и покупок нет: покупаете, когда вам нужно.</p></details>
+        <details><summary>Можно заказать без регистрации?</summary><p>Да, по обычной цене. С бесплатной регистрацией та же покупка дешевле.</p></details>
+        <details><summary>Что такое PV?</summary><p>PV — баллы за покупку. У каждого товара своё количество баллов.</p></details>
+        <details><summary>Как проходит регистрация?</summary><p>Оставьте анкету, и я помогу пройти регистрацию вместе с вами.</p></details>
+        <details><summary>Как доставка в мой город?</summary><p>Корзина показывает сумму заказа. Доставку в ваш город уточним перед оформлением.</p></details>
+      </div>
+    </section>
+
+    <section class="registration">
+      <span class="eyebrow">Бесплатная регистрация</span>
+      <h2>Хотите стать участником Atomy?</h2>
+      <p>Оставьте свои данные, и Ким Ольга Валерьевна свяжется с вами.</p>
+      <button class="primary-button" id="openRegistration">Оставить анкету</button>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-header">
+      <h2>Корзина</h2>
+      <button class="close-button" data-close aria-label="Закрыть">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Сумма</span><strong id="cartTotal">0 ₸</strong></div>
+      <div class="total-row pv"><span>Всего PV</span><strong id="cartPv">0</strong></div>
+      <button class="primary-button" id="sendCart">Заказать в WhatsApp</button>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="calculatorDrawer" aria-label="Калькулятор выгоды">
+    <div class="drawer-header">
+      <h2>Копилка выгоды</h2>
+      <button class="close-button" data-close aria-label="Закрыть">×</button>
+    </div>
+    <div class="calculator">
+      <p>Выберите товары, которые покупаете регулярно.</p>
+      <div id="calculatorItems"></div>
+      <div class="saving-card">
+        <span>Экономия за год</span>
+        <strong id="yearSaving">0 ₸</strong>
+      </div>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="registrationDrawer" aria-label="Анкета">
+    <div class="drawer-header">
+      <h2>Анкета регистрации</h2>
+      <button class="close-button" data-close aria-label="Закрыть">×</button>
+    </div>
+    <form class="registration-form" id="registrationForm">
+      <label>Имя<input name="name" required autocomplete="name"></label>
+      <label>Номер телефона<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="+7"></label>
+      <label>Город<input name="city" required autocomplete="address-level2"></label>
+      <label class="checkbox"><input name="consent" type="checkbox" required><span>Согласен на передачу анкеты партнёру</span></label>
+      <button class="primary-button" type="submit">Отправить в WhatsApp</button>
+    </form>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
