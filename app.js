@@ -2,7 +2,7 @@ const products = [
   { id: 1, name: "Атоми ХемоХИМ", category: "Здоровье", price: 51000, oldPrice: 66300, pv: 60000, image: "https://image.atomy.kz/260_260/RU/goods/R00001/org/612/250523000041612.jpg" },
   { id: 2, name: "Атоми ХемоХИМ набор 4 шт", category: "Наборы", price: 190000, oldPrice: 247000, pv: 240000, image: "https://image.atomy.kz/260_260/RU/goods/R00002/org/605/250523000041605.jpg" },
   { id: 3, name: "Атоми Кофе Арабика 50 шт", category: "Продукты питания", price: 6600, oldPrice: 8600, pv: 2000, image: "https://image.atomy.kz/610_610/RU/goods/R00973/org/646/250523000041646.jpg" },
-  { id: 4, name: "Атоми Зубная паста набор 4 шт", category: "Личная hygiene", price: 3400, oldPrice: 4500, pv: 3000, image: "https://image.atomy.kz/610_610/KZ/goods/F00523/org/371/260113000048371.jpg" },
+  { id: 4, name: "Атоми Зубная паста набор 4 шт", category: "Личная гигиена", price: 3400, oldPrice: 4500, pv: 3000, image: "https://image.atomy.kz/610_610/KZ/goods/F00523/org/371/260113000048371.jpg" },
   { id: 5, name: "Атоми Оралкеар набор", category: "Личная гигиена", price: 7800, oldPrice: 10200, pv: 7000, image: "https://image.atomy.kz/610_610/KZ/goods/F00520/org/257/251111000048257.jpg" },
   { id: 6, name: "Атоми Ивнинг Кеар набор", category: "Красота", price: 15300, oldPrice: 19900, pv: 12000, image: "https://image.atomy.kz/610_610/KZ/goods/F00351/org/864/251030000047864.jpg" },
   { id: 7, name: "Атоми Витамин С", category: "Здоровье", price: 12300, oldPrice: 16000, pv: 9000, image: "https://image.atomy.kz/260_260/RU/goods/R00003/org/612/250523000041612.jpg" },
